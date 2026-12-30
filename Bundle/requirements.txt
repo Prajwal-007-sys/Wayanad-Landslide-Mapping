@@ -1,5 +1,7 @@
 # Base Dependencies
-numpy
+numpy<2
+xarray>=2024.1.0
+zarr==3.0.10
 pillow
 scikit-learn
 matplotlib
@@ -7,7 +9,8 @@ matplotlib
 # GIS & Spatial Data Libraries
 geopandas
 shapely
-rasterio
+rasterio<1.5.0
+rioxarray
 asf-search
 
 # Visualization and Widgets
